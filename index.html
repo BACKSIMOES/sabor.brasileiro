@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sabor Brasileiro - Restaurante com deliciosos pratos brasileiros.">
+
+    <title>Sabor Brasileiro | Restaurante</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header" id="inicio">
+
+        <a href="#inicio" class="logo">
+            SABOR <span>BRASILEIRO</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#carrinho">Carrinho</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#cardapio" class="header-button">
+            Fazer pedido
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="subtitle">
+                    O VERDADEIRO SABOR DO BRASIL
+                </span>
+
+                <h1>
+                    Uma experiência de sabor
+                    <span>inesquecível.</span>
+                </h1>
+
+                <p>
+                    Descubra o prazer da verdadeira comida brasileira.
+                    Pratos deliciosos preparados com qualidade e carinho.
+                </p>
+
+                <a href="#cardapio" class="main-button">
+                    Conheça nosso cardápio
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000"
+                alt="Comida brasileira">
+
+            </div>
+
+        </section>
+
+
+        <!-- DIFERENCIAIS -->
+
+        <section class="features">
+
+            <div class="feature">
+
+                <div class="feature-icon">🍲</div>
+
+                <h3>Comida de verdade</h3>
+
+                <p>
+                    Receitas preparadas com carinho.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">🥬</div>
+
+                <h3>Ingredientes frescos</h3>
+
+                <p>
+                    Qualidade em cada detalhe.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">❤️</div>
+
+                <h3>Sabor especial</h3>
+
+                <p>
+                    Uma experiência inesquecível.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARDÁPIO -->
+
+        <section class="menu-section" id="cardapio">
+
+            <div class="section-heading">
+
+                <span class="subtitle">NOSSO CARDÁPIO</span>
+
+                <h2>Sabores que conquistam</h2>
+
+                <p>Escolha seu prato favorito.</p>
+
+            </div>
+
+
+            <div class="menu-grid">
+
+
+                <!-- PRODUTO 1 -->
+
+                <article class="food-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                    alt="Prato brasileiro">
+
+                    <div class="food-info">
+
+                        <h3>Prato Brasileiro</h3>
+
+                        <p>
+                            Arroz, feijão, carne e acompanhamentos.
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <strong>R$ 29,90</strong>
+
+                            <button
+                            type="button"
+                            class="add-button"
+                            data-name="Prato Brasileiro"
+                            data-price="29.90">
+
+                                <i class="fas fa-cart-plus"></i>
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 2 -->
+
+                <article class="food-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"
+                    alt="Frango grelhado">
+
+                    <div class="food-info">
+
+                        <h3>Frango Grelhado</h3>
+
+                        <p>
+                            Frango grelhado, arroz e salada fresca.
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <strong>R$ 27,90</strong>
+
+                            <button
+                            type="button"
+                            class="add-button"
+                            data-name="Frango Grelhado"
+                            data-price="27.90">
+
+                                <i class="fas fa-cart-plus"></i>
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 3 -->
+
+                <article class="food-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700"
+                    alt="Salada especial">
+
+                    <div class="food-info">
+
+                        <h3>Salada Especial</h3>
+
+                        <p>
+                            Salada fresca com ingredientes selecionados.
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <strong>R$ 22,90</strong>
+
+                            <button
+                            type="button"
+                            class="add-button"
+                            data-name="Salada Especial"
+                            data-price="22.90">
+
+                                <i class="fas fa-cart-plus"></i>
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUTO 4 -->
+
+                <article class="food-card">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700"
+                    alt="Prato da casa">
+
+                    <div class="food-info">
+
+                        <h3>Prato da Casa</h3>
+
+                        <p>
+                            Uma combinação especial de sabores.
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <strong>R$ 34,90</strong>
+
+                            <button
+                            type="button"
+                            class="add-button"
+                            data-name="Prato da Casa"
+                            data-price="34.90">
+
+                                <i class="fas fa-cart-plus"></i>
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARRINHO -->
+
+        <section class="cart-section" id="carrinho">
+
+            <div class="section-heading">
+
+                <span class="subtitle">SEU PEDIDO</span>
+
+                <h2>Meu carrinho 🛒</h2>
+
+                <p>
+                    Confira seus produtos antes de finalizar.
+                </p>
+
+            </div>
+
+            <div id="cart-items">
+
+                <p class="empty-cart">
+                    Seu carrinho está vazio.
+                </p>
+
+            </div>
+
+
+            <div class="cart-total">
+
+                <strong>Total:</strong>
+
+                <strong id="cart-total">R$ 0,00</strong>
+
+            </div>
+
+
+            <button
+            type="button"
+            id="checkout-button"
+            class="main-button">
+
+                <i class="fab fa-whatsapp"></i>
+                Finalizar pelo WhatsApp
+
+            </button>
+
+        </section>
+
+
+        <!-- SOBRE -->
+
+        <section class="about-section" id="sobre">
+
+            <div class="about-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900"
+                alt="Comida preparada">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="subtitle">NOSSA HISTÓRIA</span>
+
+                <h2>
+                    O sabor que lembra a casa da gente.
+                </h2>
+
+                <p>
+                    No Sabor Brasileiro, acreditamos que comida boa
+                    é aquela que reúne pessoas e cria momentos especiais.
+                </p>
+
+                <p>
+                    Trabalhamos para oferecer uma experiência deliciosa,
+                    com qualidade e dedicação.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+
+        <section class="contact-section" id="contato">
+
+            <div class="section-heading">
+
+                <span class="subtitle">FALE CONOSCO</span>
+
+                <h2>Entre em contato</h2>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <div>
+
+                    <span>📍</span>
+
+                    <h3>Endereço</h3>
+
+                    <p>Endereço do restaurante</p>
+
+                </div>
+
+
+                <div>
+
+                    <span>🕒</span>
+
+                    <h3>Funcionamento</h3>
+
+                    <p>Segunda a sábado: 11h às 22h</p>
+
+                </div>
+
+
+                <div>
+
+                    <span>📱</span>
+
+                    <h3>WhatsApp</h3>
+
+                    <p>Consulte nosso atendimento.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">
+            SABOR <span>BRASILEIRO</span>
+        </a>
+
+        <p>
+            O verdadeiro sabor da culinária brasileira.
+        </p>
+
+        <p class="copyright">
+            © 2026 Sabor Brasileiro. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <!-- WHATSAPP FLUTUANTE -->
+
+    <a
+    href="https://wa.me/5511998765432"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp">
+
+        <i class="fab fa-whatsapp"></i>
+
+        <span>WhatsApp</span>
+
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
